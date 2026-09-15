@@ -596,7 +596,7 @@ progress {
   color: #6c757d;
 }
 .blockquote-footer::before {
-  content: "— ";
+  content: "- ";
 }
 
 .img-fluid {
@@ -11251,6 +11251,7 @@ section.resume-section {
 }
 
 /* ----- Selected Work hierarchy ----- */
+#independent-engineering > .resume-section-content > h2,
 #selected-work > .resume-section-content > h2 {
   margin-bottom: 1.5rem;
 }

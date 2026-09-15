@@ -3,18 +3,18 @@
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="Full-stack AI/ML engineer and applied statistician building production data, machine-learning, MLOps, LLM and agentic systems." />
+        <meta name="description" content="Agentic AI architect and consultant designing and operating production agentic AI, LLMOps, MLOps, and data science systems." />
         <meta name="author" content="Vijay Sojitra" />
-        <title>Vijay Sojitra | Full-Stack AI/ML Engineer &amp; Applied Statistician</title>
+        <title>Vijay Sojitra | Agentic AI Architect &amp; Consultant</title>
         <link rel="canonical" href="https://vjsojitra.ixo8.com/" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://vjsojitra.ixo8.com/" />
-        <meta property="og:title" content="Vijay Sojitra | Full-Stack AI/ML Engineer &amp; Applied Statistician" />
-        <meta property="og:description" content="Full-stack AI/ML engineer and applied statistician building production data, machine-learning, MLOps, LLM and agentic systems." />
+        <meta property="og:title" content="Vijay Sojitra | Agentic AI Architect &amp; Consultant" />
+        <meta property="og:description" content="Agentic AI architect and consultant designing and operating production agentic AI, LLMOps, MLOps, and data science systems." />
         <meta property="og:site_name" content="Vijay Sojitra" />
         <meta name="twitter:card" content="summary" />
-        <meta name="twitter:title" content="Vijay Sojitra | Full-Stack AI/ML Engineer &amp; Applied Statistician" />
-        <meta name="twitter:description" content="Full-stack AI/ML engineer and applied statistician building production data, machine-learning, MLOps, LLM and agentic systems." />
+        <meta name="twitter:title" content="Vijay Sojitra | Agentic AI Architect &amp; Consultant" />
+        <meta name="twitter:description" content="Agentic AI architect and consultant designing and operating production agentic AI, LLMOps, MLOps, and data science systems." />
         <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
         <!-- Font Awesome icons (free version)-->
         <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
@@ -35,6 +35,7 @@
             <div class="collapse navbar-collapse" id="navbarResponsive">
                 <ul class="navbar-nav">
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#independent-engineering">Independent Engineering</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#selected-work">Selected Work</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Experience</a></li>
                     <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
@@ -54,16 +55,15 @@
                             Vijay
                             <span class="text-primary">Sojitra</span>
                         </h1>
-                        <div class="subheading hero-title">Full-Stack AI/ML Engineer &amp; Applied Statistician</div>
+                        <div class="subheading hero-title">Agentic AI Architect &amp; Consultant</div>
                     </div>
                     <div class="hero-meta">
-                        <p class="capability-line">Agentic AI Engineering • LLMOps • MLOps • Data Science • Data Engineering • GraphRAG • AI Web Dev</p>
+                        <p class="capability-line">Agentic AI Operations • LLMOps • MLOps • Data Science • AI Engineering/Infrastructure</p>
                         <div class="location-email">
-                            Columbus, Ohio ·
                             <a href="mailto:vjsojitra8@gmail.com">vjsojitra8@gmail.com</a>
                         </div>
                     </div>
-                    <p class="lead hero-summary">Builds the complete path from governed data pipelines and statistical modeling through experimentation, model and LLM deployment, evaluation, monitoring, APIs, and decision-support products.</p>
+                    <p class="lead hero-summary">Takes AI from raw data to dependable production systems: governed pipelines, rigorous statistical modeling, evaluated ML and LLM deployments, and the APIs, monitoring, and decision tools that teams rely on every day.</p>
                     <div class="hero-proof-grid" aria-label="Professional credentials">
                         <div class="hero-proof-item">
                             <strong>10 years</strong>
@@ -85,6 +85,147 @@
                 </div>
             </section>
             <hr class="m-0" />
+            <!-- Independent Engineering-->
+            <section class="resume-section" id="independent-engineering">
+                <div class="resume-section-content">
+                    <h2 class="mb-4">INDEPENDENT ENGINEERING</h2>
+                    <p class="work-group-intro">Independently built systems, each with tests, evaluation, and documented trade-offs. They span agentic AI, document intelligence, data products, serverless cloud pipelines, and open-source contribution.</p>
+
+                    <article class="featured-project">
+                        <div class="featured-project-main">
+                            <p class="featured-project-eyebrow">Featured Project</p>
+                            <p class="project-card-category">Agentic Document AI</p>
+                            <h4 class="project-card-title">BillFlow: Agentic Utility-Bill Retrieval, Extraction &amp; Payment</h4>
+                            <p class="project-card-summary">An end-to-end system that signs in to utility portals, retrieves new bills, extracts source-grounded fields, and sends payments through a deterministic policy gate. Read-only retrieval and irreversible payment run as separate trust domains.</p>
+                            <p class="project-card-impact"><span class="impact-label">Measured:</span> 96.3% field-level F1 (exact match) on native-PDF bills, scored by a 105-document evaluation harness with a CI regression gate.</p>
+                        </div>
+                        <div class="featured-project-aside">
+                            <ul class="project-card-list">
+                                <li>LangGraph retrieval agent with Postgres checkpointing, OTP/MFA handling, integrity checks, and resumable runs. It uses LLM self-healing selector repair against adversarial mock portals that inject 500s, 429s, layout changes, and corrupt PDFs.</li>
+                                <li>Tiered extraction: text layer, issuer classification, layout OCR, then Azure OpenAI structured outputs. Every field must cite a source span that is verified to exist in the document, then pass arithmetic and meter-read validation.</li>
+                                <li>Streamlit review queue with PDF crops and validated corrections, plus a dry-run payment graph with payee allowlists, idempotency, an anomaly ceiling, and a hash-verified audit trail</li>
+                                <li>Six synthetic degradations (scan, skew, JPEG, phone photo, stamp) per source bill, LangSmith tracing, and 110 automated tests</li>
+                            </ul>
+                        </div>
+                        <div class="featured-project-actions">
+                            <p class="project-card-status">Private repository. Architecture walkthrough and end-to-end demo available.</p>
+                        </div>
+                    </article>
+
+                    <div class="independent-project-grid">
+                        <article class="project-card">
+                            <div class="project-card-body">
+                                <p class="project-card-category">Data Product &amp; Statistical Modeling</p>
+                                <h4 class="project-card-title">ixo8: SaaS Revenue Intelligence with Published Model Error</h4>
+                                <p class="project-card-summary">A full-stack platform that models SaaS revenue from public signals, then scores those estimates against revenue verified from the companies' own payment processors.</p>
+                                <ul class="project-card-list">
+                                    <li>Company discovery from Meta Ad Library sweeps, qualification filters, and about 10 parallel enrichment connectors. Every datapoint is stored with its source URL and timestamp.</li>
+                                    <li>Read-only connectors for nine payment processors (Stripe, Paddle, Polar, Lemon Squeezy and others) plus GA4 and Search Console, with encrypted owner credentials</li>
+                                    <li>Calibration is blocked unless it passes four acceptance gates. Estimate ranges are fit on a held-out split of an 818-company truth set, raising measured coverage from 14% to 75%.</li>
+                                </ul>
+                            </div>
+                            <div class="project-card-footer">
+                                <p class="project-card-impact"><span class="impact-label">Differentiator:</span> Every estimate shows its evidence, and the model's error rate is published, including when calibration refuses to apply a correction.</p>
+                                <div class="project-card-actions">
+                                    <p class="project-card-status">TypeScript, React, tRPC, PostgreSQL, MCP API. Private product.</p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <div class="project-card-body">
+                                <p class="project-card-category">Agentic AI Systems &amp; LLMOps</p>
+                                <h4 class="project-card-title">Agentic OS: Research-to-Publication Agent Pipeline</h4>
+                                <p class="project-card-summary">A model-agnostic agent system that researches topics, drafts and critiques articles, and publishes only after a human approves.</p>
+                                <ul class="project-card-list">
+                                    <li>LangGraph workflow: Researcher, Writer, Critic, human checkpoint, then Publisher, fed by daily Hacker News, arXiv, and Medium intelligence syncs</li>
+                                    <li>Model gateway with a LanceDB semantic cache, local MLX and cloud/OpenRouter model routing, and OpenTelemetry trace spans</li>
+                                    <li>Scheduled GitHub Actions pipeline with Discord approve/reject, cross-machine draft handoff, topic denylists, health monitoring, and 359 tests</li>
+                                </ul>
+                            </div>
+                            <div class="project-card-footer">
+                                <p class="project-card-impact"><span class="impact-label">Shipped:</span> Articles published to a live blog through the approval loop. Defects found in real production runs were traced to root cause and fixed with regression tests.</p>
+                                <div class="project-card-actions">
+                                    <a class="project-card-link" href="https://ai-blog.ixo8.com/" target="_blank" rel="noopener noreferrer">View published blog</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <div class="project-card-body">
+                                <p class="project-card-category">Serverless Document AI on AWS</p>
+                                <h4 class="project-card-title">Utility Bill Extractor: Textract with Selective Bedrock Fallback</h4>
+                                <p class="project-card-summary">An event-driven AWS pipeline that converts utility-bill PDFs into a stable ten-field JSON schema.</p>
+                                <ul class="project-card-list">
+                                    <li>S3 and Lambda ingestion, Textract Queries, and SNS/SQS fan-out to a processor Lambda with a dead-letter queue for repeated failures</li>
+                                    <li>Bedrock structured output is called only for fields that fail the confidence and validation policy. Its answers are merged only after passing the same deterministic Python rules.</li>
+                                    <li>CloudWatch EMF metrics, raw OCR retention, frozen baselines, and privacy-safe aggregate evaluation</li>
+                                </ul>
+                            </div>
+                            <div class="project-card-footer">
+                                <p class="project-card-impact"><span class="impact-label">Measured:</span> Development accuracy improved from 66% to 98% across versions, with 92% field accuracy on a held-out set. The held-out result, not the development figure, is the one claimed.</p>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <div class="project-card-body">
+                                <p class="project-card-category">Data Engineering &amp; Signal Detection</p>
+                                <h4 class="project-card-title">Hiring Signal: Daily Hiring-Velocity Intelligence Pipeline</h4>
+                                <p class="project-card-summary">A scheduled pipeline that turns daily job-board snapshots into a time series showing which companies are hiring for which roles, and how fast.</p>
+                                <ul class="project-card-list">
+                                    <li>12 sources (Greenhouse, Lever, Ashby, Hacker News and others) across a 396-company watchlist. Each source passed a robots.txt and terms-of-service risk review.</li>
+                                    <li>Append-only sightings keyed on company and posting URL, which fixed a 48% undercount. A 19-category role taxonomy labels about 72% of 8,918 live listings.</li>
+                                    <li>Velocity, new-company, and spike alerts, each sent with the SQL that reproduces it, plus immutable per-run archives and rebuild-from-archive recovery</li>
+                                </ul>
+                            </div>
+                            <div class="project-card-footer">
+                                <p class="project-card-impact"><span class="impact-label">Differentiator:</span> Scraping infrastructure from a personal tool, rebuilt into a data product. The pivot is documented in a written case study.</p>
+                                <div class="project-card-actions">
+                                    <p class="project-card-status">Python, SQLite, GitHub Actions, Discord alerts. Private repository.</p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <div class="project-card-body">
+                                <p class="project-card-category">Open-Source Contribution</p>
+                                <h4 class="project-card-title">PrivateGPT: Workbench Chat UX Fixes &amp; UI Test Harness</h4>
+                                <p class="project-card-summary">Contributed to zylon-ai/private-gpt, the widely used open-source API layer for building private AI applications on local models.</p>
+                                <ul class="project-card-list">
+                                    <li>Fixed streaming auto-scroll, fixed-width chat columns, uncollapsible long messages, and missing copy actions, plus two further bugs found along the way</li>
+                                    <li>Added a dependency-free Node harness that runs inline UI functions against a fake DOM. Its 20 tests were each confirmed to fail against deliberately broken code.</li>
+                                    <li>Full project suite passed (2,386 tests). Layout, streaming, and clipboard behavior were measured against a live server.</li>
+                                </ul>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <div class="project-card-body">
+                                <p class="project-card-category">Full-Stack Product Engineering</p>
+                                <h4 class="project-card-title">ESL Tutoring Pro: Subscription Learning &amp; Digital-Content Platform</h4>
+                                <p class="project-card-summary">A complete WordPress platform for ESL tutors and learners. It organizes educational content, controls subscriber access, and manages digital downloads for a commercial tutoring-resource business.</p>
+                                <ul class="project-card-list">
+                                    <li>Custom responsive block theme for public, account, lesson-library, subscription, and content-discovery pages</li>
+                                    <li>Lesson metadata, taxonomies, subscription-product mapping, monthly download quotas, protected downloads, and logging</li>
+                                    <li>Local development workspace, testing procedures, staging deployment, and ongoing operating workflow</li>
+                                </ul>
+                            </div>
+                            <div class="project-card-footer">
+                                <p class="project-card-impact"><span class="impact-label">Differentiator:</span> End-to-end ownership of product strategy, UX, engineering, business rules, testing, and deployment.</p>
+                                <div class="project-card-actions">
+                                    <a class="project-card-link" href="https://staging.onlinetutoringresources.com/" target="_blank" rel="noopener noreferrer">View live platform</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="independent-project-footer">
+                        <p>More on GitHub: <a class="project-card-link" href="https://github.com/Vizo-AI/it-support-rag" target="_blank" rel="noopener noreferrer">hybrid-retrieval RAG</a> (BM25, FAISS, rank fusion) and a <a class="project-card-link" href="https://github.com/Vizo-AI/bank-mlops" target="_blank" rel="noopener noreferrer">default-risk MLOps service</a> (MLflow, Docker, CI/CD, Cloud Run).</p>
+                        <a class="project-card-link" href="https://github.com/Vizo-AI" target="_blank" rel="noopener noreferrer">Explore more on GitHub</a>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
             <!-- Selected Work-->
             <section class="resume-section" id="selected-work">
                 <div class="resume-section-content">
@@ -98,7 +239,7 @@
                                 <h4 class="project-card-title">Package Network Fingerprint &amp; Temperature Intelligence</h4>
                                 <p class="project-card-summary">Large-scale Azure Databricks/PySpark pipeline that derives package-network fingerprint and temperature intelligence from multi-billion-row operational source data.</p>
                                 <ul class="project-card-list">
-                                    <li>Native PySpark transformations with partition-aware joins, window operations, column pruning, and selective caching—no Python UDFs</li>
+                                    <li>Native PySpark transformations with partition-aware joins, window operations, column pruning, and selective caching, with no Python UDFs</li>
                                     <li>Approximately 4.5 billion source rows producing ~200 million Fingerprint records and ~22 million Temperature outputs with a normalized score from cold 0 to hot 1</li>
                                     <li>Row-count reconciliation, duplicate detection, and null/range validation</li>
                                 </ul>
@@ -148,157 +289,13 @@
                                 <ul class="project-card-list">
                                     <li>ARIMA, XGBoost/LightGBM, anomaly detection, and computer vision applied to distinct maintenance problems</li>
                                     <li>Event-driven alerts with technician-facing service recommendations</li>
-                                    <li>Azure AI/IoT capability scaled across 50+ manufacturing sites in a closed loop from telemetry and validation through alerting and technician feedback</li>
+                                    <li>AWS IoT capability scaled across 50+ manufacturing sites in a closed loop from telemetry and validation through alerting and technician feedback</li>
                                 </ul>
                             </div>
                             <div class="project-card-footer">
                                 <p class="project-card-impact"><span class="impact-label">Source records report:</span> 60% lower equipment downtime and approximately $1 million in additional service revenue.</p>
                             </div>
                         </article>
-                    </div>
-
-                    <h3 class="work-group-title independent-group-title">Independent Engineering</h3>
-                    <p class="work-group-intro">These projects demonstrate independently built systems across product engineering, multi-agent orchestration, agent operations, LLM reliability, retrieval, machine learning, MLOps, and vertical software development.</p>
-
-                    <article class="featured-project">
-                        <div class="featured-project-main">
-                            <p class="featured-project-eyebrow">Featured Project</p>
-                            <p class="project-card-category">Full-Stack Product Engineering</p>
-                            <h4 class="project-card-title">ESL Tutoring Pro — Subscription Learning &amp; Digital-Content Platform</h4>
-                            <p class="project-card-summary">A complete WordPress platform for ESL tutors and learners that organizes educational content, controls subscriber access, manages digital downloads, and supports a commercial tutoring-resource business.</p>
-                            <p class="project-card-impact"><span class="impact-label">Differentiator:</span> End-to-end ownership across product strategy, UX, WordPress engineering, content architecture, business rules, testing, and deployment—not merely theme customization.</p>
-                        </div>
-                        <div class="featured-project-aside">
-                            <ul class="project-card-list">
-                                <li>Custom responsive WordPress block theme for public, account, lesson-library, subscription, and content-discovery experiences</li>
-                                <li>Platform features for lesson metadata, taxonomies, subscription-product mapping, monthly download quotas, protected downloads, logging, and quota visibility</li>
-                                <li>Local development workspace, testing procedures, technical documentation, staging deployment, and ongoing operating workflow</li>
-                            </ul>
-                        </div>
-                        <div class="featured-project-actions">
-                            <a class="btn btn-cta btn-cta-primary featured-project-cta" href="https://staging.onlinetutoringresources.com/" target="_blank" rel="noopener noreferrer">View live platform</a>
-                        </div>
-                    </article>
-
-                    <div class="independent-project-grid">
-                        <article class="project-card">
-                            <div class="project-card-body">
-                                <p class="project-card-category">Multi-Agent Systems Engineering</p>
-                                <h4 class="project-card-title">Hierarchical Multi-Agent Orchestration Framework</h4>
-                                <p class="project-card-summary">A controlled system for dividing complex software work among specialized AI agents without letting unvalidated or failed outputs silently affect later stages.</p>
-                                <ul class="project-card-list">
-                                    <li>Top-level orchestrator decomposes requests and delegates bounded tasks to frontend, backend, QA, performance, review, and validation agents</li>
-                                    <li>Shared execution state with dependency-aware handoffs, task identities, artifact lineage, and structured workflow events</li>
-                                    <li>Success/failure gates, fail-closed propagation, human escalation checkpoints, and inspectable Markdown and JSON run reports</li>
-                                </ul>
-                            </div>
-                            <div class="project-card-footer">
-                                <p class="project-card-impact"><span class="impact-label">Scope:</span> Independent engineering implementation focused on reliable multi-agent coordination—not an employer production system or external user product.</p>
-                                <div class="project-card-actions">
-                                    <p class="project-card-status">Private implementation — architecture and execution walkthrough available.</p>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="project-card">
-                            <div class="project-card-body">
-                                <p class="project-card-category">Agentic AI Infrastructure &amp; Operations</p>
-                                <h4 class="project-card-title">Agentic AI Operating System — OpenClaw, Hermes and Vault Memory</h4>
-                                <p class="project-card-summary">A persistent personal AI environment connecting communication channels, specialized agents, model providers, project memory, operational controls, and recovery.</p>
-                                <ul class="project-card-list">
-                                    <li>OpenClaw communication and routing with Hermes execution profiles and controlled delegation through Discord and Telegram</li>
-                                    <li>Provider-selection and fallback patterns to reduce dependence on one local model server or hosted inference provider</li>
-                                    <li>Obsidian Vault-as-Memory with Git history, source-of-truth records, encrypted backups, integrity checks, health monitoring, and operator controls</li>
-                                </ul>
-                            </div>
-                            <div class="project-card-footer">
-                                <p class="project-card-impact"><span class="impact-label">Differentiator:</span> Communication, execution, memory, model access, safety, monitoring, and recovery designed as one operable system.</p>
-                                <div class="project-card-actions">
-                                    <p class="project-card-status">Private personal AI infrastructure with sanitized architecture and operating demonstration available.</p>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="project-card">
-                            <div class="project-card-body">
-                                <p class="project-card-category">Vertical SaaS &amp; Product Engineering</p>
-                                <h4 class="project-card-title">PriceBook Forge — Offline Pricing Software for Home-Service Contractors</h4>
-                                <p class="project-card-summary">A browser-based tool that helps small HVAC, plumbing, and electrical businesses calculate sustainable flat-rate prices and produce a branded customer price book.</p>
-                                <ul class="project-card-list">
-                                    <li>Calculates break-even and target retail hourly rates from labor, overhead, utilization, and margin assumptions with transparent math</li>
-                                    <li>Editable trade-specific repair tasks that automatically generate Good-Better-Best customer pricing</li>
-                                    <li>Branded printable output with financial assumptions kept in-browser—never transmitted to an application server</li>
-                                </ul>
-                            </div>
-                            <div class="project-card-footer">
-                                <p class="project-card-impact"><span class="impact-label">Differentiator:</span> Narrow customer segment, measurable financial problem, privacy by architecture, and an immediately usable business deliverable.</p>
-                                <div class="project-card-actions">
-                                    <p class="project-card-status">Product demonstration available.</p>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="project-card">
-                            <div class="project-card-body">
-                                <p class="project-card-category">LLM Engineering &amp; Reliability</p>
-                                <h4 class="project-card-title">Prompt Compiler — Validated, Self-Correcting LLM Pipelines</h4>
-                                <p class="project-card-summary">A framework that turns ambiguous LLM requests into structured execution contracts and rejects or corrects outputs that fail defined requirements.</p>
-                                <ul class="project-card-list">
-                                    <li>Converts requests into roles, objectives, context, constraints, processes, output schemas, acceptance criteria, and stop conditions</li>
-                                    <li>Pydantic or equivalent schema validation plus critic review to catch structural and semantic failures before acceptance</li>
-                                    <li>Bounded correction loops that feed validation errors back and record execution evidence for testing, debugging, and audit</li>
-                                </ul>
-                            </div>
-                            <div class="project-card-footer">
-                                <p class="project-card-impact"><span class="impact-label">Differentiator:</span> Reliability as executable validation and correction—not stronger wording inside a prompt alone.</p>
-                                <div class="project-card-actions">
-                                    <p class="project-card-status">Private implementation — validation demonstration available.</p>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="project-card">
-                            <div class="project-card-body">
-                                <p class="project-card-category">RAG &amp; AI Application Engineering</p>
-                                <h4 class="project-card-title">IT Support Intelligence — Hybrid Retrieval and RAG Platform</h4>
-                                <p class="project-card-summary">A support application that finds relevant historical IT resolutions with keyword and semantic search, then optionally generates a proposed response.</p>
-                                <ul class="project-card-list">
-                                    <li>BM25 keyword search and FAISS vector similarity fused with Reciprocal Rank Fusion so results are not tied to one method</li>
-                                    <li>Sentence-transformer embeddings, FastAPI endpoints, Gradio interface, caching, structured logging, rate controls, and fallbacks</li>
-                                    <li>Approximately 7,000 synthetic support tickets plus retrieval and API tests for indexing, search, and service behavior</li>
-                                </ul>
-                            </div>
-                            <div class="project-card-footer">
-                                <p class="project-card-impact"><span class="impact-label">Scope:</span> Complete retrieval path from dataset creation and indexing through hybrid ranking, API delivery, generation, fallback, and testing.</p>
-                                <div class="project-card-actions">
-                                    <p class="project-card-status">Private implementation — technical walkthrough available.</p>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="project-card">
-                            <div class="project-card-body">
-                                <p class="project-card-category">Machine Learning &amp; MLOps</p>
-                                <h4 class="project-card-title">Default-Risk ML Service — Training, Tracking, CI/CD and Serverless Inference</h4>
-                                <p class="project-card-summary">A machine-learning service that trains a credit-card default-risk model, tracks experiments, packages inference behind an API, and defines automated cloud deployment.</p>
-                                <ul class="project-card-list">
-                                    <li>TensorFlow and scikit-learn training with MLflow experiment tracking and versioned model artifacts</li>
-                                    <li>FastAPI prediction service in Docker with configurable model and preprocessing artifact loading</li>
-                                    <li>GitHub Actions for testing, image building, deployment workflow, and Google Cloud operational logging</li>
-                                </ul>
-                            </div>
-                            <div class="project-card-footer">
-                                <p class="project-card-impact"><span class="impact-label">Differentiator:</span> From model-development code to a testable, containerized inference service with a Cloud Run workflow—not a claim of a currently live public endpoint.</p>
-                                <div class="project-card-actions">
-                                    <a class="project-card-link" href="https://github.com/Vizo-AI/bank-mlops" target="_blank" rel="noopener noreferrer">View repository on GitHub</a>
-                                </div>
-                            </div>
-                        </article>
-                    </div>
-
-                    <div class="independent-project-footer">
-                        <p>Additional machine-learning, data-science, MLOps, and AI engineering work is available on GitHub.</p>
-                        <a class="project-card-link" href="https://github.com/Vizo-AI" target="_blank" rel="noopener noreferrer">Explore more on GitHub</a>
                     </div>
                 </div>
             </section>
@@ -327,7 +324,7 @@
                             <ul class="experience-bullets">
                                 <li>DOT document intelligence and decision support using AWS Textract, custom neural networks, reviewer queues, and LLM-assisted evidence validation.</li>
                                 <li>Reusable ML release and monitoring platform with standardized health monitoring across 15+ models and an approximately 2 TB/day anomaly-detection pipeline.</li>
-                                <li>Governed RAG assistant and centralized AI Gateway evaluated on answer quality, citation support, latency, and cost; reported 60% reduction in deployment time while leading delivery teams of up to 8–12.</li>
+                                <li>Governed RAG assistant and centralized AI Gateway evaluated on answer quality, citation support, latency, and cost; reported 60% reduction in deployment time.</li>
                             </ul>
                         </div>
                         <div class="flex-shrink-0"><span class="text-primary experience-dates">August 2023 – March 2025</span></div>
@@ -366,7 +363,7 @@
                             <div class="subheading mb-2">Crown Equipment Corporation</div>
                             <ul class="experience-bullets">
                                 <li>Connected-equipment analytics foundation for predictive maintenance and service recommendations.</li>
-                                <li>Azure AI/IoT program scaled across 50+ manufacturing sites with technician feedback and operational adoption loops.</li>
+                                <li>AWS IoT program scaled across 50+ manufacturing sites with technician feedback and operational adoption loops.</li>
                                 <li>Source records report 60% lower downtime and approximately $1 million in attributed additional service revenue.</li>
                             </ul>
                         </div>
@@ -378,8 +375,9 @@
                             <h3 class="mb-0">Earlier Analytics &amp; Applied Data Science</h3>
                             <div class="subheading mb-2">Ugam Solutions · HDFC Bank · PRM Fincon · Evolvalytics</div>
                             <ul class="experience-bullets mb-0">
-                                <li>Progression from SAS/SPSS/Excel automation to Python, SQL, and R pipelines.</li>
-                                <li>Credit-risk modeling and statistical testing; forecasting, segmentation, and inventory decision support.</li>
+                                <li>Built credit-risk classification models with scikit-learn, improving risk prediction accuracy by 20%.</li>
+                                <li>Automated data and reporting workflows, reducing manual effort by 40%.</li>
+                                <li>Statistical testing, forecasting, segmentation, and inventory decision support.</li>
                             </ul>
                         </div>
                         <div class="flex-shrink-0"><span class="text-primary experience-dates">2011–2017</span></div>
@@ -407,7 +405,7 @@
                         <div class="col-12 col-lg-6">
                             <div class="skill-group">
                                 <h3 class="skill-group-title">Data, Cloud &amp; Platforms</h3>
-                                <p class="mb-0">Databricks · Snowflake · AWS EMR/S3/Lambda/SageMaker/Textract · Azure OpenAI · Azure AI Search · Azure ML · Azure Data Factory · GCP/BigQuery · Kafka and Airflow</p>
+                                <p class="mb-0">Databricks · Snowflake · AWS EMR/S3/Lambda/SageMaker/Textract · Azure AI Foundry/OpenAI/AI Search/ML/Data Factory · GCP/BigQuery · Kafka and Airflow</p>
                             </div>
                         </div>
                         <div class="col-12 col-lg-6">
@@ -435,7 +433,6 @@
                             <div class="leadership-block">
                                 <h3 class="leadership-title">Technical Leadership</h3>
                                 <ul class="leadership-list">
-                                    <li>Led delivery teams of up to 8–12</li>
                                     <li>Mentored junior data scientists, AI engineers, and interns</li>
                                     <li>Supported sprint planning, architecture discussions, and technical standards</li>
                                 </ul>

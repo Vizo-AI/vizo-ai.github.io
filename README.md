@@ -1,12 +1,12 @@
-# Vijay Sojitra — AI/ML Portfolio
+# Vijay Sojitra | AI/ML Portfolio
 
 [View the live portfolio](https://vjsojitra.ixo8.com/)
 
-Personal portfolio of **Vijay Sojitra**, a Full-Stack AI/ML Engineer and Applied Statistician. The site presents selected work across large-scale data engineering, production machine learning, MLOps/LLMOps, governed LLM systems, statistical modeling, and agentic workflows.
+Personal portfolio of **Vijay Sojitra**, an Agentic AI Architect and Consultant. The site presents independent and enterprise work across agentic AI operations, LLMOps, MLOps, data science, and AI engineering and infrastructure.
 
 ## Portfolio contents
 
-- Selected enterprise and independent AI/ML engineering work
+- Independent engineering projects and selected enterprise AI/ML work
 - Professional experience and measurable outcomes
 - Technical capabilities across data, ML, cloud, MLOps, and GenAI
 - Leadership, engineering principles, and education
