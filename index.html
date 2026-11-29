@@ -29,6 +29,7 @@
   <meta name="color-scheme" content="light dark">
   <script>(function(){document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme-preference');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();</script>
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/motion.css">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Vijay Sojitra","jobTitle":"Agentic AI Architect","url":"https://vjsojitra.ixo8.com/","image":"https://vjsojitra.ixo8.com/assets/img/profile.jpg","sameAs":["https://www.linkedin.com/in/vijaysojitra","https://github.com/Vizo-AI"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Florida State University"},{"@type":"CollegeOrUniversity","name":"Sardar Patel University"}]}
   </script>
@@ -51,14 +52,14 @@
 </header>
 
 <main id="main">
-  <section class="hero" id="top">
+  <section class="hero" id="top" data-m-hero="Agentic AI">
     <div class="container hero-inner">
       <picture>
         <source srcset="assets/img/profile.webp" type="image/webp">
-        <img class="hero-photo" src="assets/img/profile.jpg" width="480" height="480" alt="Vijay Sojitra" fetchpriority="high">
+        <img data-m="wipe" class="hero-photo" src="assets/img/profile.jpg" width="480" height="480" alt="Vijay Sojitra" fetchpriority="high">
       </picture>
       <div class="hero-text">
-        <h1 class="hero-name">Vijay <span>Sojitra</span></h1>
+        <h1 class="hero-name" data-m-intro>Vijay <span>Sojitra</span></h1>
         <p class="hero-title">Agentic AI Architect</p>
         <p class="hero-tagline">I design and ship AI systems that hold up in production: evaluated, governed and measured.</p>
         <p class="hero-meta"><small>10 years in production ML &amp; AI · MS Statistical Data Science (FSU) · MS Statistics</small></p>
@@ -82,7 +83,7 @@
     </ul>
   </section>
 
-  <section class="section" id="work">
+  <section class="section" id="work" data-chapter="01 / Work">
     <div class="container">
       <h2 class="section-title">Selected work</h2>
       <article class="project-card is-featured reveal">
@@ -101,7 +102,7 @@
           <p class="card-summary">Models SaaS revenue from public signals, then scores it against processor-verified revenue.</p>
           <p class="card-metric"><strong>14% to 75%</strong> measured coverage, 818-company truth set.</p>
           <ul class="tag-list"><li>TypeScript</li><li>tRPC</li><li>PostgreSQL</li></ul>
-          <a class="video-facade" href="https://youtu.be/Tg2VjfDX228" data-video-id="Tg2VjfDX228" aria-label="Play walkthrough video: ixo8">
+          <a class="video-facade" data-m="wipe" href="https://youtu.be/Tg2VjfDX228" data-video-id="Tg2VjfDX228" aria-label="Play walkthrough video: ixo8">
               <img src="https://i.ytimg.com/vi/Tg2VjfDX228/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
               <span class="play-icon" aria-hidden="true"></span>
               <span class="video-length">1:09</span>
@@ -113,7 +114,7 @@
           <p class="card-summary">Researches, drafts and critiques articles, publishing only after human approval.</p>
           <p class="card-metric"><strong>359</strong> tests, live blog.</p>
           <ul class="tag-list"><li>LangGraph</li><li>LanceDB</li><li>OpenTelemetry</li></ul>
-          <a class="video-facade" href="https://youtu.be/MVDpBcbh2aY" data-video-id="MVDpBcbh2aY" aria-label="Play walkthrough video: Agentic OS">
+          <a class="video-facade" data-m="wipe" href="https://youtu.be/MVDpBcbh2aY" data-video-id="MVDpBcbh2aY" aria-label="Play walkthrough video: Agentic OS">
               <img src="https://i.ytimg.com/vi/MVDpBcbh2aY/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
               <span class="play-icon" aria-hidden="true"></span>
               <span class="video-length">1:21</span>
@@ -126,7 +127,7 @@
           <p class="card-summary">Turns daily job-board snapshots into hiring-velocity time series by company and role.</p>
           <p class="card-metric"><strong>396</strong> companies, 12 sources.</p>
           <ul class="tag-list"><li>Python</li><li>SQLite</li><li>GitHub Actions</li></ul>
-          <a class="video-facade" href="https://youtu.be/GJJOZ_fnixU" data-video-id="GJJOZ_fnixU" aria-label="Play walkthrough video: Hiring Signal">
+          <a class="video-facade" data-m="wipe" href="https://youtu.be/GJJOZ_fnixU" data-video-id="GJJOZ_fnixU" aria-label="Play walkthrough video: Hiring Signal">
               <img src="https://i.ytimg.com/vi/GJJOZ_fnixU/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
               <span class="play-icon" aria-hidden="true"></span>
               <span class="video-length">1:27</span>
@@ -138,7 +139,7 @@
           <p class="card-summary">Event-driven AWS pipeline turning utility-bill PDFs into a ten-field JSON schema.</p>
           <p class="card-metric"><strong>92%</strong> held-out field accuracy.</p>
           <ul class="tag-list"><li>Textract</li><li>Bedrock</li><li>Lambda</li></ul>
-          <a class="video-facade" href="https://youtu.be/ujhB0_cLhn4" data-video-id="ujhB0_cLhn4" aria-label="Play walkthrough video: Utility Bill Extractor">
+          <a class="video-facade" data-m="wipe" href="https://youtu.be/ujhB0_cLhn4" data-video-id="ujhB0_cLhn4" aria-label="Play walkthrough video: Utility Bill Extractor">
               <img src="https://i.ytimg.com/vi/ujhB0_cLhn4/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
               <span class="play-icon" aria-hidden="true"></span>
               <span class="video-length">1:08</span>
@@ -149,7 +150,7 @@
           <h4 class="card-title">Self-Hosted AI Research &amp; MCP Platform</h4>
           <p class="card-summary">A self-hosted platform for AI research workflows, built around the Model Context Protocol (MCP).</p>
           <ul class="tag-list"><li>Self-hosted</li><li>MCP</li></ul>
-          <a class="video-facade" href="https://youtu.be/CWDrCNx8dh0" data-video-id="CWDrCNx8dh0" aria-label="Play walkthrough video: Self-Hosted AI Research &amp; MCP Platform">
+          <a class="video-facade" data-m="wipe" href="https://youtu.be/CWDrCNx8dh0" data-video-id="CWDrCNx8dh0" aria-label="Play walkthrough video: Self-Hosted AI Research &amp; MCP Platform">
               <img src="https://i.ytimg.com/vi/CWDrCNx8dh0/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
               <span class="play-icon" aria-hidden="true"></span>
               <span class="video-length">1:16</span>
@@ -160,7 +161,7 @@
           <h4 class="card-title">SignalMint: SaaS Market Intelligence</h4>
           <p class="card-summary">A SaaS market-intelligence and decision-support platform.</p>
           <ul class="tag-list"><li>SaaS</li><li>Market intelligence</li></ul>
-          <a class="video-facade" href="https://youtu.be/RVr8OZyE4cM" data-video-id="RVr8OZyE4cM" aria-label="Play walkthrough video: SignalMint">
+          <a class="video-facade" data-m="wipe" href="https://youtu.be/RVr8OZyE4cM" data-video-id="RVr8OZyE4cM" aria-label="Play walkthrough video: SignalMint">
               <img src="https://i.ytimg.com/vi/RVr8OZyE4cM/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
               <span class="play-icon" aria-hidden="true"></span>
               <span class="video-length">1:35</span>
@@ -175,7 +176,7 @@
           <p class="card-summary">Routes natural-language requests between SQL querying and cited document retrieval under governance controls.</p>
           <p class="card-metric"><strong>Fail-closed</strong> validation before execution.</p>
           <ul class="tag-list"><li>Azure OpenAI</li><li>Azure AI Search</li><li>MLflow</li></ul>
-          <a class="video-facade" href="https://youtu.be/QE1vqqkTP6I" data-video-id="QE1vqqkTP6I" aria-label="Play walkthrough video: Governed Self-Service Operations Intelligence">
+          <a class="video-facade" data-m="wipe" href="https://youtu.be/QE1vqqkTP6I" data-video-id="QE1vqqkTP6I" aria-label="Play walkthrough video: Governed Self-Service Operations Intelligence">
               <img src="https://i.ytimg.com/vi/QE1vqqkTP6I/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
               <span class="play-icon" aria-hidden="true"></span>
               <span class="video-length">1:13</span>
@@ -207,7 +208,7 @@
     </div>
   </section>
 
-  <section class="section section-soft" id="experience">
+  <section class="section section-soft" id="experience" data-chapter="02 / Experience">
     <div class="container">
       <h2 class="section-title">Experience</h2>
       <ol class="timeline">
@@ -239,7 +240,7 @@
     </div>
   </section>
 
-  <section class="section" id="skills">
+  <section class="section" id="skills" data-chapter="03 / Skills">
     <div class="container">
       <h2 class="section-title">Skills</h2>
       <div class="skill-groups">
@@ -267,7 +268,7 @@
     </div>
   </section>
 
-  <section class="section section-soft" id="education">
+  <section class="section section-soft" id="education" data-chapter="04 / Education">
     <div class="container">
       <h2 class="section-title">Education</h2>
       <ul class="edu-list">
@@ -277,7 +278,7 @@
     </div>
   </section>
 
-  <section class="section contact" id="contact">
+  <section class="section contact" id="contact" data-chapter="05 / Contact">
     <div class="container">
       <h2 class="section-title">Contact</h2>
       <p>The fastest way to reach me is email. I reply within one business day.</p>
@@ -290,11 +291,14 @@
     </div>
   </section>
 
-  <aside class="freelance-banner"><div class="container"><a href="mailto:vjsojitra8@gmail.com?subject=Consulting%20inquiry">Work with me: AI consulting &amp; project engagements →</a></div></aside>
+  <aside class="freelance-banner"><div class="container"><a href="consulting/">Work with me: AI consulting &amp; project engagements →</a></div></aside>
 </main>
 
 <footer class="site-footer"><div class="container">© 2026 Vijay Sojitra</div></footer>
 <script src="js/scripts.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="js/motion.js" defer></script>
 <script type="module" src="https://cdn.jsdelivr.net/npm/@georapbox/theme-toggle-element@4.0.2/dist/theme-toggle-defined.js"></script>
 </body>
 </html>

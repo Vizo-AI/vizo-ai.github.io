@@ -1,0 +1,107 @@
+/* Styles for js/motion.js. Everything is scoped to html.motion, which the script adds
+   only when GSAP loaded and reduced motion is off, so the static page is unaffected. */
+
+/* Hero: clip box, collapse line and giant outlined marquee */
+.motion [data-m-hero] {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  clip-path: inset(0% 0% 0% 0%);
+  --m-line: 0;
+}
+.motion [data-m-hero]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 2px;
+  margin-top: -1px;
+  background: var(--accent);
+  transform: scaleX(var(--m-line));
+  opacity: var(--m-line);
+  pointer-events: none;
+}
+.m-marquee {
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  bottom: -0.3em;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  font-family: var(--font-head);
+  font-size: clamp(6rem, 20vw, 17rem);
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--line);
+}
+.m-marquee span { display: inline-block; will-change: transform; }
+
+/* Content after the hero scrolls over it while it is pinned */
+.motion [data-m-hero] ~ *, .motion .pin-spacer ~ * { position: relative; z-index: 1; }
+.motion [data-m-hero] ~ .section:not(.section-soft),
+.motion .pin-spacer ~ .section:not(.section-soft) { background: var(--bg); }
+
+/* Word masks used by intro headings and statements */
+.m-w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+.m-wi { display: inline-block; will-change: transform, opacity; }
+[data-m="words"] .m-w { overflow: visible; }
+
+/* Section titles: outlined, filled left to right by --fill */
+.motion .section-title {
+  width: fit-content;
+  color: transparent;
+  -webkit-text-stroke: 1.2px var(--ink);
+  background: linear-gradient(90deg, var(--ink) var(--fill, 0%), transparent var(--fill, 0%));
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.motion .contact .section-title { margin-inline: auto; }
+
+/* Timeline progress line drawn over the grey track */
+.motion .timeline { position: relative; --m-prog: 0; }
+.motion .timeline::before {
+  content: "";
+  position: absolute;
+  left: -2px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--accent);
+  transform-origin: top;
+  transform: scaleY(var(--m-prog));
+}
+
+/* Corner chapter label */
+.m-chapter {
+  position: fixed;
+  z-index: 40;
+  top: calc(var(--header-h) + 14px);
+  right: max(20px, calc((100vw - var(--maxw)) / 2));
+  padding: 4px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--header-bg);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  pointer-events: none;
+  visibility: hidden;
+}
+@media (max-width: 959.98px) { .m-chapter { display: none; } }
+
+/* Windows high contrast and print: plain text, no effects */
+@media (forced-colors: active) {
+  .motion .section-title { color: CanvasText; -webkit-text-stroke: 0; background: none; }
+  .m-marquee, .m-chapter { display: none; }
+}
+@media print {
+  .motion .section-title { color: #1f2328; -webkit-text-stroke: 0; background: none; }
+  .m-marquee, .m-chapter, .motion [data-m-hero]::after { display: none; }
+  .motion [data-m-hero] { clip-path: none !important; }
+}
