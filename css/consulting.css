@@ -30,13 +30,12 @@
   margin-top: 32px;
   padding-top: 16px;
   border-top: 1px solid var(--line);
-  font-size: 1.05rem;
+  font-size: clamp(1.35rem, 2.3vw, 1.6rem);
   font-weight: 600;
   line-height: 1.4;
   text-align: center;
   color: var(--ink-soft);
 }
-.c-trust span + span { font-size: 0.95rem; color: var(--muted); }
 
 /* Problems and offers */
 .problem-grid, .offer-grid { display: grid; gap: 20px; grid-template-columns: 1fr; }
@@ -126,8 +125,44 @@
 }
 
 /* Testimonials */
-.testimonial-grid { display: grid; gap: 20px; grid-template-columns: 1fr; }
-@media (min-width: 960px) { .testimonial-grid { grid-template-columns: repeat(2, 1fr); } }
+.t-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+.t-count { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); font-variant-numeric: tabular-nums; }
+.t-controls { display: none; gap: 8px; }
+.t-carousel.is-enhanced .t-controls { display: flex; }
+.t-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px; padding: 0;
+  border: 1.5px solid var(--line); border-radius: 50%;
+  background: var(--surface); color: var(--ink); cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+.t-btn:hover { border-color: var(--accent); color: var(--accent-text); }
+.t-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.t-pause .i-play, .is-paused .t-pause .i-pause { display: none; }
+.is-paused .t-pause .i-play { display: inline; }
+.t-track {
+  --gap: 20px;
+  --per: 1.12;
+  position: relative;
+  display: flex;
+  gap: var(--gap);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding-bottom: 4px;
+}
+.t-track::-webkit-scrollbar { display: none; }
+.t-track:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: var(--radius); }
+.t-track > .testimonial {
+  flex: 0 0 calc((100% - (var(--per) - 1) * var(--gap)) / var(--per));
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+}
+.t-track .testimonial figcaption { margin-top: auto; padding-top: 16px; }
+@media (min-width: 640px) { .t-track { --per: 2; } }
+@media (min-width: 960px) { .t-track { --per: 3; } }
 figure.testimonial {
   margin: 0;
   padding: 24px 20px;
@@ -146,7 +181,7 @@ figure.testimonial {
   line-height: 1;
   color: var(--accent);
 }
-.testimonial figcaption { margin-top: 16px; display: grid; gap: 2px; }
+.testimonial figcaption { display: grid; gap: 2px; }
 .t-name { font-weight: 700; }
 .t-role { color: var(--muted); font-size: 0.95rem; }
 .t-source { font-size: 0.85rem; }
