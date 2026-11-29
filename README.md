@@ -1,20 +1,23 @@
-# Vijay Sojitra | AI/ML Portfolio
+# Vijay Sojitra | Resume Site
 
-[View the live portfolio](https://vjsojitra.ixo8.com/)
+Personal resume site for an Agentic AI Architect. Live: https://vjsojitra.ixo8.com/
 
-Personal portfolio of **Vijay Sojitra**, an Agentic AI Architect and Consultant. The site presents independent and enterprise work across agentic AI operations, LLMOps, MLOps, data science, and AI engineering and infrastructure.
+## Stack
 
-## Portfolio contents
+- Static HTML, hand-written CSS (no framework), and a small vanilla JS file for the mobile nav and click-to-load YouTube walkthroughs.
+- No build step. Hosted on GitHub Pages from `main`, with the custom domain set by `CNAME`.
 
-- Independent engineering projects and selected enterprise AI/ML work
-- Professional experience and measurable outcomes
-- Technical capabilities across data, ML, cloud, MLOps, and GenAI
-- Leadership, engineering principles, and education
-- Links to public repositories and professional profiles
+## Structure
 
-## Technology
-
-Static HTML, CSS, and JavaScript, deployed through GitHub Pages from the `main` branch.
+```
+/
+├── index.html          page markup and content
+├── css/styles.css      stylesheet (design tokens, layout, motion)
+├── js/scripts.js       mobile nav and video click-to-load
+├── assets/img/         portrait, link-preview image, favicon
+├── CNAME               custom domain for GitHub Pages
+└── .nojekyll           serve files as-is, no Jekyll processing
+```
 
 ## Local preview
 
@@ -24,19 +27,17 @@ From the repository root:
 python3 -m http.server 8000
 ```
 
-Open `http://127.0.0.1:8000`.
+Then open http://localhost:8000
 
-## Deployment
+## Deploy
 
-Changes merged into `main` are published through GitHub Pages.
+Merge changes into `main` and push. GitHub Pages redeploys automatically.
 
 ```bash
-git switch main
-git pull --ff-only origin main
 git merge --no-ff your-feature-branch
 git push origin main
 ```
 
-## Repository scope
+## Notice
 
-This repository contains the public source for my personal portfolio. Personal content, résumé material, project descriptions, branding, and images are not intended for reuse.
+This repository publishes the source for a personal resume site. Personal content, resume material, project descriptions, branding, and images are not for reuse.
